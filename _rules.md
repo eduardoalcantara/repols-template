@@ -41,7 +41,8 @@ Em conflito: nível superior prevalece. Se irresolvido → pause e peça esclare
 ## Regras de documentação
 
 - `status.md` e `timeline.md` registram pendências e alterações do repositório **final** (projeto derivado). No repositório-fonte do template, não gravar o histórico do template nesses arquivos.
-- Entregas materiais geram relatório em `reports/`.
+- Quando o usuário pedir um relatório, grave o relatório em `reports/`. O chat informa o caminho do arquivo. A resposta no chat não substitui o arquivo.
+- Entregas materiais também geram relatório em `reports/`.
 - Specs novas usam `spec-template.md`; concluídas vão para `specs/done/`.
 
 ## Regras de validação

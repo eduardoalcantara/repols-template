@@ -26,7 +26,7 @@ Se `AGENTS.md` ainda tiver a seção "Gatilho — sair do modo template", execut
 2. Ler só o necessário (tabela acima).
 3. Executar só o escopo confirmado (sem refactor espontâneo).
 4. Validar ou declarar limitação. `validate-structure.ps1` e `validate-structure.sh` ficam de fora deste passo: não rodam ao abrir um chat, ao seguir uma spec ou numa tarefa intermediária. Rodam sozinhos depois de implementar o template neste repo e depois de cada atualização de template.
-5. No projeto derivado, atualizar `status.md` / `timeline.md` se material. No repo-fonte do template, não preencher esses arquivos com o histórico do template.
+5. No projeto derivado, atualizar `status.md` / `timeline.md` se material. No repo-fonte do template, não preencher esses arquivos com o histórico do template. Se o usuário pediu um relatório, grave o arquivo em `reports/` antes da resposta. O chat informa o caminho. A resposta no chat não substitui o arquivo.
 6. Gravar/append CCIA se prompt relevante (projetos derivados; não no repo-fonte do template; não em Commit+Push exclusivo). Enquanto `AGENTS.md` tiver a seção `Gatilho — CCIA`, não gravar.
 7. Responder com dados mínimos + DoD.
 
