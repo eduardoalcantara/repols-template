@@ -1,5 +1,14 @@
 # template-changes.md
 
+## 1.2.0 — 2026-12-15
+
+- **Versão:** 1.2.0
+- **Data:** 2026-12-15
+- **O que mudou:** a gravação do CCIA fica na seção `Sempre` do `AGENTS.md`. Cada turno grava o prompt literal e a resposta final literal. Relatório pedido pelo usuário vai para `reports/`.
+- **Por quê:** a ordem de gravar estava fora do texto que a IA vê em todo turno, e a frase "se relevante" deixava a transcrição para depois.
+- **Arquivos afetados:** `AGENTS.md`, `rules.md`, `flow.md`, `prompts/readme.md`, `spec-root.md`, `setup.md`, `reports/readme.md`.
+- **O que a IA do repo alvo deve fazer:** se o CCIA está ativo, deixar na seção `Sempre` o item que manda gravar ao fim do turno, sem resumir, sem inventar e sem reconstituir. Não apagar esse item. Atualizar as frases que ainda digam "se relevante". Um relatório pedido pelo usuário é arquivo em `reports/`. Mostrar o que vai mudar e aplicar só depois de um sim.
+
 ## 1.1.0 — 2026-12-13
 
 - **Versão:** 1.1.0

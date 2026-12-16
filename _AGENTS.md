@@ -9,7 +9,8 @@ Cursor, OpenCode e Codex leem este arquivo. Claude Code entra por `CLAUDE.md` (`
 - Não invente requisitos. Não extrapole o escopo confirmado.
 - Se faltar contexto, houver contradição ou escopo indefinido: pause e peça esclarecimento.
 - Não use `.prompt-status`. O mecanismo está desativado. Não crie, não leia e não atualize esse arquivo.
-- Não leia CCIA/handoff sem pedido explícito do usuário (`@arquivo`).
+- Não leia CCIA/handoff sem pedido explícito do usuário (`@arquivo`). Não ler não dispensa gravar.
+- Enquanto a seção `Gatilho — CCIA` existir, não grave CCIA. Quando ela já não existir e as regras de gravar CCIA continuarem: ao fim de cada turno, grave no CCIA deste chat o prompt literal e a resposta final literal. Não resuma, não invente e não reconstituta o diálogo depois. Commit+Push exclusivo não grava.
 
 ## Onde está cada norma
 
@@ -58,12 +59,13 @@ Se ela já não existir, esta seção manda. Não grave CCIA nem handoff enquant
 
 Sim:
 
-- Apague só esta seção.
+- Apague só esta seção. Não apague o item da seção `Sempre` que manda gravar o CCIA ao fim do turno. Esse item passa a valer.
 - Deixe as regras de CCIA e handoff valendo neste repositório. Se ainda disserem "só projetos derivados" ou "não gravar no repo-fonte", apague essa restrição.
 
 Não:
 
 - Apague esta seção.
+- Apague o item da seção `Sempre` que manda gravar o CCIA ao fim do turno.
 - Retire as regras que mandam gravar, ler ou formatar CCIA e handoff em `AGENTS.md`, `spec-root.md`, `rules.md`, `flow.md`, `prompts/readme.md`, `setup.md`, `specs/optional/bootstrap-personalizar-projeto.md` e `specs/optional/software-multi-produto.md`.
 - Em `prompts/readme.md`, deixe a pasta como colas reutilizáveis, sem transcrição de chat nem handoff. Não apague `prompts/` nem o arquivo: ele está na árvore mínima.
 - Não invente outro mecanismo de conversa no lugar.

@@ -27,14 +27,14 @@ Se `AGENTS.md` ainda tiver a seção "Gatilho — sair do modo template", execut
 3. Executar só o escopo confirmado (sem refactor espontâneo).
 4. Validar ou declarar limitação. `validate-structure.ps1` e `validate-structure.sh` ficam de fora deste passo: não rodam ao abrir um chat, ao seguir uma spec ou numa tarefa intermediária. Rodam sozinhos depois de implementar o template neste repo e depois de cada atualização de template.
 5. No projeto derivado, atualizar `status.md` / `timeline.md` se material. No repo-fonte do template, não preencher esses arquivos com o histórico do template. Se o usuário pediu um relatório, grave o arquivo em `reports/` antes da resposta. O chat informa o caminho. A resposta no chat não substitui o arquivo.
-6. Gravar/append CCIA se prompt relevante (projetos derivados; não no repo-fonte do template; não em Commit+Push exclusivo). Enquanto `AGENTS.md` tiver a seção `Gatilho — CCIA`, não gravar.
+6. Ao fim do turno, gravar no CCIA deste chat o prompt literal e a resposta final literal. Não resumir, não inventar e não reconstituir o diálogo depois. Não gravar no repo-fonte do template, nem enquanto `AGENTS.md` tiver a seção `Gatilho — CCIA`, nem em Commit+Push exclusivo.
 7. Responder com dados mínimos + DoD.
 
 `.prompt-status` está desativado. Não criar nem atualizar.
 
 ## CCIA / handoff
 
-- **Gravar/append** (projetos derivados): 1 arquivo por chat; transcrição **literal** prompt↔resposta; após entrega relevante.
+- **Gravar/append** (projetos derivados): 1 arquivo por chat; ao fim de cada turno, o prompt literal e a resposta final literal. Não resumir, não inventar e não reconstituir depois.
 - CCIA **não** é resumo de entrega — isso é `timeline.md` / `status.md`.
 - Repo-fonte deste template: **não** gravar CCIA de conversa.
 - Handoff diário (resumo de sessão) se pedido.
@@ -48,7 +48,7 @@ Se `AGENTS.md` ainda tiver a seção "Gatilho — sair do modo template", execut
 - [ ] Sem refactor fora do pedido
 - [ ] Validação ou limitação declarada
 - [ ] Docs atualizados se material
-- [ ] CCIA gravado/append se relevante (derivados; não no repo-fonte do template)
+- [ ] CCIA deste turno gravado, literal (derivados; não no repo-fonte do template; salvo Commit+Push exclusivo)
 - [ ] Próximo passo explícito
 
 ## Limite de exploração

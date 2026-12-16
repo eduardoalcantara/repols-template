@@ -71,7 +71,7 @@ Em `docs/adr/` (se ainda não existir): pasta com `readme.md` explicando que dec
 - [ ] Esta spec foi promovida de `optional/` → `to-do/` antes da implementação
 - [ ] Nenhuma stack concreta imposta sem ADR ou pedido explícito
 - [ ] Documentação atualizada (`status.md`, `timeline.md`)
-- [ ] CCIA gravado se a entrega for relevante (ler CCIA só sob pedido explícito)
+- [ ] CCIA deste turno gravado, literal, salvo Commit+Push exclusivo (ler CCIA só sob pedido explícito)
 
 ## Impacto
 
