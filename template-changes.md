@@ -1,5 +1,14 @@
 # template-changes.md
 
+## 1.4.0 — 2026-12-24
+
+- **Versão:** 1.4.0
+- **Data:** 2026-12-24
+- **O que mudou:** o cabeçalho da tabela dos scripts passa a ser `Script` e o nome do arquivo. As colunas `Campo` e `Valor` saem. A linha `Função` continua abaixo.
+- **Por quê:** `Script` e o nome do arquivo já eram a primeira linha do corpo. O `table-cli` trata a primeira linha do Markdown como cabeçalho da tabela.
+- **Arquivos afetados:** `rules-scripts.md`, `AGENTS.md`.
+- **O que a IA do repo alvo deve fazer:** em `rules-scripts.md`, trocar a identificação para o cabeçalho `Script` e o nome do arquivo, com a linha `Função` abaixo. Nos scripts que desenham a tabela, a primeira linha do Markdown passa a ser `| Script | <nome do arquivo> |`. Mostrar o que vai mudar e aplicar só depois de um sim.
+
 ## 1.3.0 — 2026-12-24
 
 - **Versão:** 1.3.0
