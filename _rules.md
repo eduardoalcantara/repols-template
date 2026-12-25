@@ -70,7 +70,7 @@ Detalhe: `scripts/readme.md`, `core/readme.md`, `core/scripts/readme.md`. UX com
 - Alterar `spec-root.md` só com intenção explícita de mudar a arquitetura.
 - `.prompt-status` está **desativado**. Não criar, não ler, não atualizar e não versionar.
 - CCIA (projetos derivados): **1 arquivo por chat**, transcrição **literal** prompt↔resposta (append); **não** é resumo de entrega (`timeline.md` / `status.md`). Formato em `prompts/readme.md`.
-- CCIA: ao fim de cada turno, grave o prompt literal e a resposta final literal. Não resuma, não invente e não reconstituta o diálogo depois. **Ler** só se o usuário pedir explicitamente. Não ler não dispensa gravar.
+- CCIA: ao fim de cada turno, grave o prompt literal e a resposta final literal. Grave o CCIA antes da única resposta no chat. A resposta no chat sai uma vez. Gravar o CCIA não é uma nova resposta: depois do append, não repita o texto no chat. Não resuma, não invente e não reconstituta o diálogo depois. **Ler** só se o usuário pedir explicitamente. Não ler não dispensa gravar.
 - Repositório-fonte deste template: **não** gravar arquivos CCIA de conversa. Isso vale enquanto a pasta raiz contiver `template` no nome. A saída desse modo é o gatilho em `AGENTS.md`.
 - Enquanto `AGENTS.md` tiver a seção `Gatilho — CCIA`, não gravar CCIA nem handoff. Essa seção pergunta uma vez e, conforme a resposta, mantém ou retira as regras.
 - Em Commit+Push exclusivo: não gravar/append CCIA.
