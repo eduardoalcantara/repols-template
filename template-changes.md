@@ -1,5 +1,23 @@
 # template-changes.md
 
+## 1.7.0 — 2026-12-25
+
+- **Versão:** 1.7.0
+- **Data:** 2026-12-25
+- **O que mudou:** o mini-repo deixa de levar `scripts/automation/assemble-mini-repo.ps1` e `assemble-mini-repo.sh`. O `readme` dessa pasta e os `tools-windows.md` e `tools-linux.md` deixam de citar a montagem.
+- **Por quê:** esses scripts montam o mini-repo a partir do template original. O repo derivado não monta o mini-repo.
+- **Arquivos afetados:** `scripts/automation/assemble-mini-repo.ps1`, `scripts/automation/assemble-mini-repo.sh`, `scripts/automation/readme.md`, `tools-windows.md`, `tools-linux.md`.
+- **O que a IA do repo alvo deve fazer:** se esses scripts ou essas citações existirem neste repositório, retire-os. Mostre o que vai mudar e aplique só depois de um sim.
+
+## 1.6.0 — 2026-12-25
+
+- **Versão:** 1.6.0
+- **Data:** 2026-12-25
+- **O que mudou:** quando o turno inclui commit, o CCIA atual é gravado antes do commit e entra no mesmo commit. O CCIA não é gravado de novo depois do commit.
+- **Por quê:** gravar o CCIA depois do commit deixava o arquivo do CCIA sujo no repositório.
+- **Arquivos afetados:** `AGENTS.md`, `rules.md`, `flow.md`, `prompts/readme.md`, `spec-root.md`, `setup.md`.
+- **O que a IA do repo alvo deve fazer:** se o CCIA está ativo, atualizar esses arquivos com a ordem de gravar o CCIA antes do commit. Não apagar a gravação literal do CCIA. Mostrar o que vai mudar e aplicar só depois de um sim.
+
 ## 1.5.0 — 2026-12-25
 
 - **Versão:** 1.5.0
